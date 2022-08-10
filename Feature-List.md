@@ -5,10 +5,10 @@
 ### 4. Auction Items (Display)
 ### 5. Show Sponsors
 ### 6. Admin Role
+### 7. Select Tee Time
 
 # Nice to have
-### 7. Pay Sign Up fee
-### 8. Download Team Picture (Gallery)
-### 9. Auction Items (Donate)
-### 10. Login with Google Username
-
+### 1. Download Team Picture (Gallery)
+### 2. Auction Items (Donate)
+### 3. Login with Google Username
+### 4. Pay Sign Up fee
