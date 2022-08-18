@@ -31,6 +31,7 @@
 
 # Tournament Payment
  * As a user I'd like to be able be directed to the tournaments venmo page to pay online
+ * As a admin user I'd like to be able to reset all payments for all users at the end of the tournament
 
 # Display Flight Winners/Scores
  * As a user I'd like to be able to view flight winners and scores from the tournament
