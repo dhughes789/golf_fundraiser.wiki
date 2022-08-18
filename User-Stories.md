@@ -49,6 +49,7 @@
  * Admin
  * User
    * Captain
- * Guest
+   * Team member
+   * Guest
 
 
