@@ -21,7 +21,8 @@
  * As a team captain I'd like to be able to remove myself from a team, but delegate a new team captain before removal.
  * As a team captain I'd like to be able to remove my team.
  * As a team captain who is adding an existing user/account to their team, I'd like to be asked to confirm/link existing users/accounts and link account to the team based off of unique identifier (name, number, or email)
- * As and admin user I'd like to be able to reset all team_id's at the end of the tournament
+ * As an admin user I'd like to be able to reset all team_id's at the end of the tournament
+ * As an admin user I'd like to be able to mark a teammate as paid
 
 # Collect Player Contact Information
  * As a user with a created account, I'd like the option to enter and store my name, email, shirt size, phone number
