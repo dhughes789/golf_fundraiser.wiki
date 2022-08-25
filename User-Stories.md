@@ -53,6 +53,7 @@
  * User
    * Captain
    * Team member
-   * Guest
-
+ * Prospect
+   * Team member
+ * Guest (view only)
 
