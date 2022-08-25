@@ -32,7 +32,7 @@ Table team {
   tee_time_id int [ref: > tee_time.id]
   payment float
   score int
-  flight_id int [ref: < flight.id]
+  standing_id int [ref: - standing.id]
 }
 
 Table teammate {
@@ -44,9 +44,10 @@ Table teammate {
   paid boolean
 }
 
-Table flight {
+Table standing {
   id int
-  name varchar
+  tee_time_id int [ref: > tee_time.id]
+  flight varchar
   position int
   prize varchar
 }
