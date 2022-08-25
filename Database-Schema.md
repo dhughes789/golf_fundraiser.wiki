@@ -1,9 +1,19 @@
 Table user {
   id int
   name varchar
+  hashed_password varchar
   email varchar
-  phone varchar
+  phone int
   admin boolean
+  shirt_size varchar
+}
+
+Table prospect {
+  id int
+  // team_id int [ref: > team.id]
+  name varchar
+  email varchar
+  phone int
   shirt_size varchar
 }
 
@@ -20,7 +30,6 @@ Table team {
   id int
   name varchar
   tee_time_id int [ref: > tee_time.id]
-  captain_id int
   payment float
   score int
   flight_id int [ref: < flight.id]
@@ -29,6 +38,7 @@ Table team {
 Table teammate {
   id int
   team_id int [ref: > team.id]
+  prospect_id int [ref: > prospect.id]
   user_id int [ref: > user.id]
   captain boolean
   paid boolean
@@ -41,7 +51,18 @@ Table flight {
   prize varchar
 }
 
-Table auction {
+Table raffle {
   id int
-  user_id int
-} 
+  imageUrl varchar
+  description varchar
+  donor varchar
+}
+
+Table sponsor {
+  id int
+  imageUrl varchar
+  year int
+  name varchar
+  phone int
+  email varchar
+}
