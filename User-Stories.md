@@ -22,7 +22,6 @@
  * As a team captain I'd like to be able to remove my team.
  * As a team captain who is adding an existing user/account to their team, I'd like to be asked to confirm/link existing users/accounts and link account to the team based off of unique identifier (name, number, or email)
  * As an admin user I'd like to be able to reset all team_id's at the end of the tournament
- * As an admin user I'd like to be able to mark a teammate as paid
 
 # Collect Player Contact Information
  * As a user with a created account, I'd like the option to enter and store my name, email, shirt size, phone number
@@ -33,7 +32,7 @@
 
 # Tournament Payment
  * As a user I'd like to be able be directed to the tournaments venmo page to pay online
- * As a admin user I'd like to be able to reset all payments for all users at the end of the tournament
+ * As an admin user I'd like to be able to mark a teammate as paid
 
 # Display Flight Winners/Scores
  * As a user I'd like to be able to view flight winners and scores from the tournament
@@ -41,12 +40,12 @@
 
 # Raffle Items (Display)
  * As a user I'd like to be able to view raffle items
- * As an admin user I'd like to be able to add raffle items for users to view
+ * As an admin user I'd like to be able to add raffle items for users and guests to view
  * As user I'd like to be able to buy raffle tickets on the website 
 
 # Show Sponsors
  * As a user I'd like to be able to view sponsors
- * As an admin user I'd like to be able to add sponsors for the users to view
+ * As an admin user I'd like to be able to CRUD sponsors for the users and guests to view
 
 # Roles
  * Admin
